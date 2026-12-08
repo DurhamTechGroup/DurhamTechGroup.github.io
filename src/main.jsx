@@ -5,7 +5,7 @@ import Hours from "./components/Hours";
 import App from "./App";
 import Tac from "./components/Tac";
 import Privacy from "./components/Privacy";
-import Uac from "./components/Uac";
+import Uac from "./components/UAC";
 import ComputerRepair from "./components/ComputerRepair";
 import VirusRemoval from "./components/VirusRemoval";
 import Upgrades from "./components/Upgrades";
